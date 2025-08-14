@@ -43,7 +43,7 @@ This task assesses your ability to:
 ### Installation
 1. Clone the repository:  
 ```bash
-git clone https://github.com/nav-commits/Backend-Logic.git
+git clone https://github.com/nav-commits/Backend-Logic-.git
 cd Backend-Logic
 npm install
 npm start
